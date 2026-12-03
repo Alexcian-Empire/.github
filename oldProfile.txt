@@ -1,3 +1,7 @@
 Name: Alex The Alexcían Haxxorman 
-Bio: "Alex From Alexcían Empire." 
-README Start: Alex
+
+Start Of Bio: "Alex From Alexcían Empire." 
+
+README Start: 
+"## <p align="center"> AlexHyperGG Subjujaka / ArchangelSec 
+## <p align="center"> AlexHyperGG Von Subjujaka" 
